@@ -15,4 +15,4 @@ See [AGENTS.md](AGENTS.md) for the rules on branches, commits and pull requests.
 
 ## License
 
-No license has been chosen yet.
+Copyright (C) 2026 Aureka (aureka-systems). Licensed under the GNU Affero General Public License v3.0 only (`AGPL-3.0-only`), see [LICENSE](LICENSE).
